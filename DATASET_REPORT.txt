@@ -1,0 +1,16 @@
+FER-2013 DATASET INSPECTION
+Train images: 28709
+Test images: 7178
+Total: 35887
+Corrupt/unreadable images: 0
+
+Per-class counts:
+angry      train= 3995 test=  958
+disgust    train=  436 test=  111
+fear       train= 4097 test= 1024
+happy      train= 7215 test= 1774
+neutral    train= 4965 test= 1233
+sad        train= 4830 test= 1247
+surprise   train= 3171 test=  831
+
+The supplied test folder is reserved for final evaluation only.
